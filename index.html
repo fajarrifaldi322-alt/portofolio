@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Fajar Rifaldi</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar__logo">
+  <i class="fa-solid fa-code logo-icon"></i>
+  <span class="logo-text">Lilstevy<span class="dot">.id</span></span>
+</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkToggle" class="dark-btn">🌙</button>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="image-wrapper">
+          <img src="profil fajar.jpg" alt="Foto Fajar" class="profile-img" />
+        </div>
+        <div class="badge">Available for Work</div>
+        <h1 class="hero-title">
+          Halo, saya
+          <span class="accent">Fajar Rifaldi</span>
+        </h1>
+        <h2 class="hero-subtitle">Web Developer</h2>
+        <p class="hero-desc">
+          Saya seorang mahasiswa yang sedang belajar pemrograman web. Saya memiliki
+          semangat untuk terus belajar dan mengembangkan keterampilan saya di bidang
+          ini. Saya percaya bahwa dengan kerja keras dan dedikasi, saya dapat
+          mencapai tujuan saya sebagai seorang web developer yang handal.
+        </p>
+        <div class="btn-group">
+          <a href="#portfolio" class="btn-primary">Lihat Portofolio</a>
+          <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <h2 class="section-title">Keahlian Saya</h2>
+
+      <p style="margin-top: -30px; margin-bottom: 40px; color: #010508; font-size: 1.1rem">
+        Teknologi yang saya kuasai
+      </p>
+
+      <div class="skills__grid">
+        <div class="skill-card">
+          <div class="icon">📄</div>
+          <h3>HTML5</h3>
+          <p>Belajar menyusun kerangka halaman web agar rapi dan mudah dibaca oleh browser.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">🎨</div>
+          <h3>CSS3</h3>
+          <p>Mencoba berbagai warna, font, dan layout untuk tampilan web yang estetik.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">🚀</div>
+          <h3>JavaScript</h3>
+          <p>Mulai mengenal logika pemrograman agar website bisa merespons pengguna.</p>
+        </div>
+        <div class="skill-card">
+          <div class="icon">⚙️</div>
+          <h3>GitHub</h3>
+          <p>Menggunakan Github untuk menyimpan folder project kuliah secara online.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <h2 class="section-title">Project Saya</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="ss web.jpg" alt="P1" /></div>
+          <div class="portfolio-info">
+            <h3>Membuat Website Laundry
+            </h3>
+            <p>
+              Membuat Website Laundry dengan HTML, CSS, dan JavaScript.
+            </p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img-box"><img src="gui.jpeg" alt="P2" /></div>
+          <div class="portfolio-info">
+            <h3>Java GUI Application</h3>
+            <p>
+              Tampilan Java GUI yang saya buat dan kembangkan semuanya menggunakan VS Code sebagai
+              editor utamanya .
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2 class="contact-title">Contact Saya</h2>
+      <div class="message-box">
+        <form>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-user"></i>
+              Nama
+            </label>
+            <input type="text" placeholder="Masukkan nama kamu" required />
+          </div>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-paper-plane"></i>
+              Email
+            </label>
+            <input type="email" placeholder="Alamat email kamu" required />
+          </div>
+          <div class="form-group">
+            <label>
+              <i class="fa-solid fa-comment-dots"></i>
+              Pesan
+            </label>
+            <textarea placeholder="Tulis pesan untuk Fajar..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Kirim Pesan</button>
+        </form>
+      </div>
+
+      <div class="contact-row">
+        <a href="https://www.instagram.com/fajarrfldii" class="contact-item instagram" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+          <span>fajarrfldii</span>
+        </a>
+        <a href="https://wa.me/6281265034022" class="contact-item whatsapp" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+        <a href="mailto:fajarrifaldi322@gmail.com" class="contact-item email">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+        <a href="#" class="contact-item github">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+        <div class="contact-item address">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Medan</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Dibuat dengan sepenuh hati oleh Fajar Rifaldi ✨</p>
+    </footer>
+<script>
+const toggle = document.getElementById("darkToggle");
+
+// cek preferensi tersimpan
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  toggle.textContent = "☀️";
+} 
+// kalau belum ada, ikut sistem
+else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+  document.body.classList.add("dark");
+  toggle.textContent = "☀️";
+}
+
+toggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    toggle.textContent = "☀️";
+    localStorage.setItem("theme", "dark");
+  } else {
+    toggle.textContent = "🌙";
+    localStorage.setItem("theme", "light");
+  }
+});
+</script>
+  </body>
+</html>
